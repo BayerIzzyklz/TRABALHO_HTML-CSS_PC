@@ -1,0 +1,119 @@
+
+body {
+  margin: 0;
+  font-family:  "Montserrat", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;;
+  color:#1d2433;
+  background:#f2f4f8;
+  line-height: 1.5;
+}
+.painel {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  min-height: 100vh;
+}
+
+
+.menulateralesq {
+  position: sticky;
+  top: 0;
+  height: 100%;
+  gap: 2rem;
+  padding: 2rem 1.75rem;
+  background: #1b2540;
+  color: #eef2fa;
+}
+
+.perfil { text-align: center; }
+
+.foto {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.nome {
+   margin: 1rem 0 .25rem;
+   font-size: 1.5rem; 
+   font-weight: 800; }
+.curso {
+   margin: 0 0 .75rem;
+   font-size: .85rem; 
+   font-weight: 600; 
+  color:#c3cce0; }
+
+.competencias h2 { 
+  margin: 0 0 1rem; 
+  font-size: 1.2rem;
+  font-weight: 700; }
+
+.competencias h3 {
+   margin: 1.25rem 0 .5rem; 
+  font-size: .85rem;
+  font-weight: 600;
+  color: #c3cce0;
+ }
+
+.principal {
+  display: grid;
+  align-content: start;
+  gap: 1rem;
+  width: 100%;
+  max-width: 880px;
+  padding: 2.5rem;
+}
+
+.titulodireito{ 
+  margin: 1rem 0 0;
+   font-size: 1.5rem; 
+   font-weight: 800;
+  font-family:  "Montserrat", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;; }
+
+.contatos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.balao {
+  align-content: start;
+  gap: .5rem;
+  padding: 1.25rem;
+  background: #ffffff;
+  border: 2px solid #1b2540;
+  border-radius: 14px;
+}
+.balao h3 { margin: 0; font-size: 1rem; }
+
+.trimestre summary {
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem 1.25rem;
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.tarefa { 
+  display: flex; 
+  align-items: center; 
+  gap: .75rem;
+  padding: .45rem 0;
+   font-family: Arial, sans-serif;
+  font-size: 1rem
+}
+
+.trimestre {
+  background: #ffffff;
+  border: 2px solid #5d6068;
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+
+
+
+
+
+
+
+

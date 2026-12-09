@@ -1,0 +1,33 @@
+#equipe {
+    background-color: #dce6f1;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 10px;
+    text-align: center;
+}
+
+#equipe h2 {
+    color: #304b68;
+    margin-bottom: 15px;
+}
+
+.nome {
+    text-align: center;
+    display:block;
+}
+
+.botaoretorno {
+  display: inline-block;
+  padding: 14px 28px;
+  font-size: larger;
+  font-weight: 600;
+  color: #000000;
+  text-decoration: none;
+ color: #304b68;
+margin-bottom: 15px;
+}
+
+a {
+    text-decoration: none;
+    color:inherit;
+}
