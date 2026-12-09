@@ -9,7 +9,7 @@ O trabalho tem como objetivo colocar em prática os conhecimentos adquiridos dur
 
 - HTML5
 - CSS3
-- 
+
 ## Orientação
 
 **Professor:** Francisco Adalberto de Lima Filho.
